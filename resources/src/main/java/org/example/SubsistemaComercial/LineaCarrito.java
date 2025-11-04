@@ -3,7 +3,7 @@ import jakarta.persistence.*;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 @Entity
-@Table(name = "Carrito")
+@Table(name = "linea_carrito")
 @Data
 @NoArgsConstructor
 

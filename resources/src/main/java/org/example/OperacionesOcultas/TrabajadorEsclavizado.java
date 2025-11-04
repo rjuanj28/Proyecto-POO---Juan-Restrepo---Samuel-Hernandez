@@ -15,10 +15,17 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 
 public class TrabajadorEsclavizado {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int ID, edad;
-    private String nombre, paisOrigen, fechaCaptura, salud, asignadoA;
+    private int ID;
+
+    private int edad;
+    private String nombre;
+    private String paisOrigen;
+    private String fechaCaptura;
+    private String salud;
+    private String asignadoA;
 
     public TrabajadorEsclavizado(int ID, int edad, String nombre, String paisOrigen, String fechaCaptura, String salud, String asignadoA){
         this.ID = ID;
